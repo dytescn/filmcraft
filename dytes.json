@@ -1,0 +1,25 @@
+{
+  "name": "filmcraft",
+  "uuid": "366f99f6-1e5d-43a0-abed-8279491a29b7",
+  "version": "0.21.1",
+  "description": "FilmCraft: An open-source nonlinear video editor written from scratch in pure Rust",
+  "keywords": [
+    "design_soft",
+    "filmcraft"
+  ],
+  "author": "funxdata",
+  "type": "design_soft",
+  "license": "MIT OR Apache-2.0",
+  "exports": {},
+  "platform-exports": {
+    "windows": {
+      "./target/release/filmcraft.exe": "filmcraft.exe"
+    },
+    "linux": {
+      "./target/release/filmcraft": "filmcraft.bin"
+    },
+    "macos": {
+      "./target/release/filmcraft": "filmcraft.app"
+    }
+  }
+}
