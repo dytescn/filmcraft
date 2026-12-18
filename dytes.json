@@ -18,7 +18,7 @@
     "windows": {
       "./target/release/filmcraft.exe": {
         "file": "filmcraft.exe",
-        "sha256": "8d9fc141b79a9ab826be00f266dd732dcfa78905ced87448e7ff5e5f15e587c5"
+        "sha256": "e5ae236b72c011b3acd240361608d2a41af4ff1c3beda9edfdde565f7150919b"
       }
     }
   },
