@@ -9,17 +9,20 @@
   "license": "MIT OR Apache-2.0",
   "name": "filmcraft",
   "platform-exports": {
-    "linux": {
+    "windows_x64": {
+      "./target/release/filmcraft.exe": "filmcraft.exe"
+    },
+    "linux_x64": {
       "./target/release/filmcraft": "filmcraft.bin"
     },
-    "macos": {
+    "linux_arm64": {
+      "./target/release/filmcraft": "filmcraft.arm"
+    },
+    "macos_x64": {
       "./target/release/filmcraft": "filmcraft.app"
     },
-    "windows": {
-      "./target/release/filmcraft.exe": {
-        "file": "filmcraft.exe",
-        "sha256": "e5ae236b72c011b3acd240361608d2a41af4ff1c3beda9edfdde565f7150919b"
-      }
+    "macos_arm64": {
+      "./target/release/filmcraft": "filmcraft.app"
     }
   },
   "type": "design_soft",
